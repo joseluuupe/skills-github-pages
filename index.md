@@ -3,7 +3,8 @@ title: Welcome to my blog!
 ---
 # Hello, this is my first web page
 ## Actualidad
-### Año nuevo 2027
+- Informamos la triste noticia del fallecimiento de un integrante de la familia llamada deedpool.
+## Lista de cosas hechas
 - [ ] Baño
 - [X] Cague
 ## Noticias
